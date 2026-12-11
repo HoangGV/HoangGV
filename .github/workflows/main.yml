@@ -39,7 +39,7 @@ jobs:
           NGAY=$(date +%d/%m/%Y)
           NGAY_TRONG_NAM=$(date +%-j)
 
-          LINE="Hôm nay là **${THU}** ngày **${NGAY}** (ngày thứ ${NGAY_TRONG_NAM} của năm). Chào mừng bạn đã ghé thăm trang GitHub của mình 🌱"
+          LINE="Hôm nay là ${THU} ngày ${NGAY}, là ngày thứ ${NGAY_TRONG_NAM} của năm. Chào mừng bạn đã ghé thăm trang GitHub của mình 🌱"
 
           sed -i "s|<!-- TODAY:START -->.*<!-- TODAY:END -->|<!-- TODAY:START -->${LINE}<!-- TODAY:END -->|" README.md
 
@@ -52,7 +52,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Không có thay đổi, bỏ qua commit."
           else
-            git commit -m "chore: cập nhật ngày $(TZ='Asia/Ho_Chi_Minh' date +%d/%m/%Y)"
+            git commit -m "Good day"
             git push
           fi
 
