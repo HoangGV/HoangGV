@@ -1,6 +1,6 @@
 # 👋 Xin chào, mình là Hoàng!
 
-<!-- TODAY:START -->Hôm nay là Thứ 6 ngày 11/12/2026, là ngày thứ 345 của năm. Chào mừng bạn đã ghé thăm trang GitHub của mình 🌱<!-- TODAY:END -->
+<!-- TODAY:START -->Hôm nay là Thứ 7 ngày 12/12/2026, là ngày thứ 346 của năm. Chào mừng bạn đã ghé thăm trang GitHub của mình 🌱<!-- TODAY:END -->
 
 ## 🙋 Giới thiệu
 
